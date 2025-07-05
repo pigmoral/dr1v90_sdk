@@ -1,0 +1,7 @@
+CHIP=dr1v90
+MSS_FILE=system.mss
+OS=standalone
+PROJECT_LOCATION=F:/al_data/FS01_DR1V90M/lyh/03_demo/3_2_01_fpsoc_sdk_base/02_boot_mode/soc_sdk/soc_base
+PROCESSOR=rpu
+HPF_FILE=fpga_prj.hpf
+PROJECT_NAME=soc_base

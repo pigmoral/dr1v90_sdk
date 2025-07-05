@@ -1,0 +1,17 @@
+eclipse.preferences.version=1
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.elf.debug.707841247/COMPILE_PREFIX/delimiter=;
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.elf.debug.707841247/COMPILE_PREFIX/operation=append
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.elf.debug.707841247/COMPILE_PREFIX/value=${IDE_ROOT_PATH}/toolchain/gcc/riscv/fpsoc/bin/riscv64-unknown-elf-
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.elf.debug.707841247/append=true
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.elf.debug.707841247/appendContributed=true
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.elf.debug.707841247/bsp_loc/delimiter=;
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.elf.debug.707841247/bsp_loc/operation=append
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.elf.debug.707841247/bsp_loc/value=F\:/al_data/FS01_DR1V90M/lyh/03_demo/3_2_01_fpsoc_sdk_base/02_boot_mode/soc_sdk/soc_base
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.elf.release.1751806751/COMPILE_PREFIX/delimiter=;
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.elf.release.1751806751/COMPILE_PREFIX/operation=append
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.elf.release.1751806751/COMPILE_PREFIX/value=${IDE_ROOT_PATH}/toolchain/gcc/riscv/fpsoc/bin/riscv64-unknown-elf-
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.elf.release.1751806751/append=true
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.elf.release.1751806751/appendContributed=true
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.elf.release.1751806751/bsp_loc/delimiter=;
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.elf.release.1751806751/bsp_loc/operation=append
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.elf.release.1751806751/bsp_loc/value=F\:/al_data/FS01_DR1V90M/lyh/03_demo/3_2_01_fpsoc_sdk_base/02_boot_mode/soc_sdk/soc_base

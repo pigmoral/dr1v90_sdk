@@ -1,0 +1,11 @@
+eclipse.preferences.version=1
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.lib.debug.1621067009/COMPILE_PREFIX/delimiter=;
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.lib.debug.1621067009/COMPILE_PREFIX/operation=append
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.lib.debug.1621067009/COMPILE_PREFIX/value=${IDE_ROOT_PATH}/toolchain/gcc/riscv/fpsoc/bin/riscv64-unknown-elf-
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.lib.debug.1621067009/append=true
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.lib.debug.1621067009/appendContributed=true
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.lib.release.21935123/COMPILE_PREFIX/delimiter=;
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.lib.release.21935123/COMPILE_PREFIX/operation=append
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.lib.release.21935123/COMPILE_PREFIX/value=${IDE_ROOT_PATH}/toolchain/gcc/riscv/fpsoc/bin/riscv64-unknown-elf-
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.lib.release.21935123/append=true
+environment/project/ilg.gnumcueclipse.managedbuild.cross.riscv.config.lib.release.21935123/appendContributed=true
